@@ -25,6 +25,6 @@
 * logged in users can bookmark events that interests them and save them for later.
 
 ## Bonus
-* Google Maps integration
+* AWS upload
 * Search
 
