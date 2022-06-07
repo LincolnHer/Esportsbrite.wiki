@@ -25,6 +25,7 @@
 ## 6. Bookmark events
 * logged in users can bookmark events that interests them and save them for later.
 
+## 7. Other
 * AWS upload
 * Search
 
