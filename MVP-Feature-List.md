@@ -17,6 +17,7 @@
 * logged in users can get tickets for any event that interests them.
 * Once the user registers for an event, users will be able to see what events they have 
 
+# Bonus
 ## 5. Categories
 * Logged in users can browse events by categories
 * Logged in users can assign categories to their events
@@ -24,7 +25,6 @@
 ## 6. Bookmark events
 * logged in users can bookmark events that interests them and save them for later.
 
-## Bonus
 * AWS upload
 * Search
 
