@@ -86,7 +86,8 @@
 * As a logged in user, I want to be able to update the amount of tickets I have for an event. 
 
 **Acceptance Criteria**
-- [ ] 
+- [ ] On the tickets page, there will be an edit button the ticket.
+- [ ] When I click on the edit button, I can update the amount of tickets I want.
 
 ### Delete Tickets
 * As a logged in user, I want to be delete a ticket for an event. 
