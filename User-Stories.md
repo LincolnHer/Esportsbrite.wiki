@@ -97,6 +97,7 @@
 - [ ] When I click on the delete button, it will delete the ticket.
 
 
+# Stretch Goals
 ## 4. Categories
 ### Create a Category
 * As a logged in user,  I want to be able to categorize my event.
