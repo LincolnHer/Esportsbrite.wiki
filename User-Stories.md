@@ -19,11 +19,6 @@
 - [ ] I need to enter my email and password to login
 - [ ] If my information does not match, I get an error message "Invalid user information"
 
-
-### Edit User Profile
-* As a user with account, I would like to be able to edit my user profile
-
-
 ### Logout
 * As a user with account, I would like to be able to log out
 
@@ -37,7 +32,8 @@
 * As a logged in user, I want to be able to create new events. 
 
 **Acceptance Criteria**
-- [ ] On the navbar there should be a create event button.  When I click it, it will direct me to a create event page. 
+- [ ] On the navbar there should be a create event button.  When I click it, it will direct me to a create event page.
+- [ ] In the create event page I will be able to add in details such as name, location, description etc. about the event I am hosting.
 
 ### Read Events
 * As a logged in user, I want to be able to view all events on the splash and home page.
@@ -68,7 +64,7 @@
 - [ ] When I select an event that was created by other users, I cannot see the delete button.  
 
 ## 3. Registration / Tickets
-### Create tickets
+### Create Tickets
 * As a logged in user, I want to be able to register / purchase tickets for an event. 
 
 **Acceptance Criteria**
@@ -83,11 +79,11 @@
 
 
 ### Update Tickets
-* As a logged in user, I want to be able to update the amount of tickets I have for an event. 
+* As a logged in user, I want to be able to update the quantity of tickets I have for an event. 
 
 **Acceptance Criteria**
-- [ ] On the tickets page, there will be an edit button the ticket.
-- [ ] When I click on the edit button, I can update the amount of tickets I want.
+- [ ] On the tickets page, there will be an edit button on each ticket.
+- [ ] When I click on the edit button, I can update the quantity of tickets to the amount I want.
 
 ### Delete Tickets
 * As a logged in user, I want to be delete a ticket for an event. 
