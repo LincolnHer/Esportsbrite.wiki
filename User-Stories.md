@@ -24,7 +24,7 @@
 
 **Acceptance Criteria**
 - [ ] The logout button will be under the users email upon hover.
-- [ ] Clicking on the logout button will me out and redirect me to the splash page.
+- [ ] Clicking on the logout button will log me out and redirect me to the splash page.
 
 
 ## 2. Events 
