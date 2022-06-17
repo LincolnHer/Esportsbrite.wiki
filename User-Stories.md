@@ -23,7 +23,8 @@
 * As a user with account, I would like to be able to log out
 
 **Acceptance Criteria**
-- [ ] The logout button will be under the users email upon hover.
+- [ ] Upon hovering the profile menu on the top right, a dropdown will appear.
+- [ ] The logout button will be in the dropdown list.
 - [ ] Clicking on the logout button will log me out and redirect me to the splash page.
 
 
@@ -39,8 +40,6 @@
 * As a logged in user, I want to be able to view all events on the splash and home page.
   
 **Acceptance Criteria**
-- [ ] There will be a manage events upon hovering over the menu on the top right when logged in.
-- [ ] When I click on the manage events button it will direct to a page that shows all of the events that I own.
 - [ ] At the center of the page, I should be able to view my own and other users events that were created.
 - [ ] When I click on an event, I will be redirected to the page of the clicked event.
 
